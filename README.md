@@ -42,6 +42,12 @@ The screenshots show the real app with fictional data.
 | You need a free, open source tool, several users or invoicing | An open source tracker such as [Kimai](https://www.kimai.org/) |
 | Your needs are very unusual | Building from scratch may suit you better |
 
+Detailed comparisons:
+
+- [Build a time tracker with AI, or start from code that already runs? (with Kimai)](compare/build-or-buy.md)
+- [MyHoursLog or DRYTRIX TimeTracker: timesheet or invoice?](compare/drytrix-timetracker.md)
+- [MyHoursLog or solidtime: log the workday, or time each issue?](compare/solidtime.md)
+
 ## What you get for €49
 
 - The complete application source code, with downloads of later published releases
